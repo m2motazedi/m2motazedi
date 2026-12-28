@@ -18,18 +18,18 @@ img,svg{display:block}
 .hl{display:inline-block;padding:0 .24em .06em;border-radius:.32em;background:var(--chip);color:var(--ink);transform:rotate(var(--tilt,-1.5deg));line-height:1.04}
 
 /* hero */
-#hero{height:600px;background:var(--paper);border-radius:26px 26px 0 0}
+#hero{height:1000px;background:var(--paper);border-radius:26px 26px 0 0}
 #hero .copy{left:44px;top:48px;width:380px;gap:16px}
 #hero .who{font-weight:600;font-size:18px;opacity:1}
 #hero .copy p{width:330px}
 .fig{transform-origin:50% 60%}
 .fig img{position:absolute;height:100%;top:0}
 
-/* merge mansion */
-#metacore{height:620px;background:var(--world)}
-#metacore .glow{inset:0;background:radial-gradient(70% 62% at 50% 46%,#383f4c,#21252d 62%,#16181d)}
-#metacore .copy{left:163px;top:206px;width:520px;gap:18px;text-align:center}
-#metacore h2{font-size:56px;line-height:1.08}
+/* merge mansion: the dark section the beard hangs into */
+#hero .dark{background:linear-gradient(#4a566c,#38414f 58%,#0e1213)}
+#hero .copy.lead{top:640px;width:392px;gap:14px}
+#hero .copy.lead h2{font-size:42px;line-height:1.08}
+#hero .copy.lead p{width:auto}
 
 #esh{height:520px;background:#0e1213}
 #esh .grid{inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:47px 47px}
@@ -67,13 +67,12 @@ img,svg{display:block}
 /* phone: authored at 390, not shrunk from the desktop board */
 .mob .s{width:390px}
 .mob h1{font-size:45px}.mob h2{font-size:36px}.mob p{font-size:16px}.mob .m{font-size:14px}
-.mob #hero{height:752px;border-radius:18px 18px 0 0}
+.mob #hero{height:1300px;border-radius:18px 18px 0 0}
 .mob #hero .copy{left:24px;top:32px;width:342px;gap:12px}
 .mob #hero .who{font-size:16px}
 .mob #hero .copy p{width:342px}
-.mob #metacore{height:640px}
-.mob #metacore .copy{left:30px;top:196px;width:330px;gap:16px}
-.mob #metacore h2{font-size:41px}
+.mob #hero .copy.lead{top:976px}
+.mob #hero .copy.lead h2{font-size:36px}
 .mob #esh{height:520px}.mob #esh .copy{left:24px;top:32px;width:342px}
 .mob #rivals{height:510px}.mob #rivals .copy{left:24px;top:32px;width:342px}
 .mob #figbridge{height:520px}.mob #figbridge .copy{left:24px;top:32px;width:342px}
@@ -81,15 +80,13 @@ img,svg{display:block}
 .mob #tools{height:340px}.mob #tools h2{left:24px;top:36px;width:350px;font-size:35px;line-height:1.3}
 .mob #clay{height:490px}.mob #clay h2{font-size:36px;letter-spacing:-.02em}
 .mob #clay .copy{left:24px;right:auto;width:342px;top:auto;bottom:30px;justify-content:flex-end}
-.mob #outro{height:560px}.mob #outro .copy{left:24px;bottom:18px;width:342px}
+.mob #outro{height:540px}.mob #outro .copy{left:24px;bottom:18px;width:342px}
 .mob #outro h2{font-size:36px}
 .mob #links{height:84px;border-radius:0 0 18px 18px}
 .mob .pill{height:46px;font-size:16px;top:8px}
 .mob .pill.a{left:24px;width:98px}.mob .pill.b{left:138px;width:120px}
 
 .mob #cutoff .copy{gap:10px}
-.mob #metacore h2{font-size:41px}
 h1,h2{text-wrap:balance}
 .copy p{text-wrap:pretty}
 #tools h2{text-wrap:wrap}
-.mob #metacore h2{text-wrap:wrap}

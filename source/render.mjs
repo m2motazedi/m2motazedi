@@ -28,8 +28,6 @@ function turn() {
 }
 const states = () => { const f = []; for (let i = 0; i < 6; i++) { f.push([[i], 1500]); for (const k of [.2, .48, .72, .88, .96]) f.push([[i, (i + 1) % 6, k], 40]); } return f; };
 
-const part = () => [[0, 700], ...Array.from({ length: 34 }, (_, i) => [(i + 1) / 34, 40])];
-
 const args = process.argv.slice(2);
 const sizes = args.includes('desk') ? [false] : args.includes('mob') ? [true] : [false, true];
 const only = args.filter((a) => a !== 'desk' && a !== 'mob');
@@ -55,8 +53,6 @@ await Promise.all(sizes.map(async (mob) => {
   if (want('hero')) await film('hero', 'hero', turn(), (s) => window.hero(s));
   if (want('rivals')) await save('rivals-still', sharp(await grab('rivals')));
   if (want('rivals')) await film('rivals', 'rivals', states(), (s) => window.header(...s));
-  if (want('metacore')) await save('metacore-still', sharp(await grab('metacore')));
-  if (want('metacore')) await film('metacore', 'metacore', part(), (t) => window.curtain(t), 1); // plays once and stays open
   for (const id of ['esh', 'figbridge', 'cutoff', 'tools', 'clay', 'outro'].filter(want)) await save(id, sharp(await grab(id)));
   if (want('links')) {
   const links = await grab('links'); const m = await sharp(links).metadata(); const third = Math.round(m.width / 3);
