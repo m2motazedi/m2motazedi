@@ -1,0 +1,8 @@
+{
+  "name": "profile-artwork",
+  "private": true,
+  "type": "module",
+  "description": "Renders the README artwork. Needs the Portfolio repo checked out next to this one.",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "puppeteer-core": "^25.9.0", "sharp": "^0.35.3" }
+}

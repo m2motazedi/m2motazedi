@@ -1,0 +1,95 @@
+@font-face{font-family:Baloo;src:url(../../Portfolio/public/fonts/Baloo2-Variable.woff2);font-weight:400 800}
+@font-face{font-family:General;src:url(../../Portfolio/public/fonts/GeneralSans-Variable.woff2);font-weight:200 700}
+:root{--paper:#faf3ea;--ink:#1f1818;--world:#16181d;--deep:#221a1a;--coral:#ea5a3d;--peach:#f69e80;--leaf:#8ead65;--sun:#f6c544;--sky:#6e9bf4;--candy:#ef6fbe}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
+body{font-family:General;-webkit-font-smoothing:antialiased;color:var(--paper)}
+.s{position:relative;overflow:hidden;width:846px}
+.s>*{position:absolute}
+h1,h2{font-family:Baloo;font-weight:700;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:62px}
+h2{font-size:46px}
+p{font-size:17px;line-height:1.45;opacity:.9}
+.m{font-size:15px;opacity:.68}
+.copy{display:flex;flex-direction:column;gap:12px}
+.copy .m{margin-top:2px}
+.on-paper{color:var(--ink)}
+img,svg{display:block}
+.hl{display:inline-block;padding:0 .24em .06em;border-radius:.32em;background:var(--chip);color:var(--ink);transform:rotate(var(--tilt,-1.5deg));line-height:1.04}
+
+/* hero */
+#hero{height:600px;background:var(--paper);border-radius:26px 26px 0 0}
+#hero .copy{left:44px;top:48px;width:380px;gap:16px}
+#hero .who{font-weight:600;font-size:18px;opacity:1}
+#hero .copy p{width:330px}
+.fig{transform-origin:50% 60%}
+.fig img{position:absolute;height:100%;top:0}
+
+/* merge mansion */
+#metacore{height:620px;background:var(--world)}
+#metacore .glow{inset:0;background:radial-gradient(70% 62% at 50% 46%,#383f4c,#21252d 62%,#16181d)}
+#metacore .copy{left:163px;top:206px;width:520px;gap:18px;text-align:center}
+#metacore h2{font-size:56px;line-height:1.08}
+
+#esh{height:520px;background:#0e1213}
+#esh .grid{inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:47px 47px}
+#esh .glow{inset:0;background:radial-gradient(60% 60% at 50% 85%,#1f6b4d66,transparent)}
+#esh .copy{left:44px;top:44px;width:520px}
+
+#rivals{height:430px;background:#1a1038}
+#rivals .copy{left:44px;top:52px;width:372px}
+#rivals .hdr{filter:drop-shadow(0 14px 26px #0009)}
+#rivals .hdr img{width:100%}
+
+#figbridge{height:410px;background:#12141d}
+#figbridge .copy{left:44px;top:52px;width:330px}
+.panel{border-radius:14px;overflow:hidden;box-shadow:0 20px 50px #000a}
+.panel img{width:100%}
+
+#cutoff{height:430px;background:#140a0c}
+#cutoff .copy{left:44px;top:36px;width:700px;gap:8px}
+
+#tools{height:300px;background:var(--world)}
+#tools h2{left:44px;top:54px;width:760px;font-size:50px;line-height:1.24}
+
+#clay{height:380px;background:#050404}
+#clay .copy{right:36px;top:0;bottom:0;width:360px;justify-content:center}
+#clay h2{font-size:39px;white-space:nowrap}
+
+#outro{height:470px;background:var(--paper)}
+#outro .copy{left:44px;bottom:26px;width:400px}
+#outro h2{font-size:46px}
+#links{height:104px;background:var(--paper);border-radius:0 0 26px 26px}
+.pill{display:inline-flex;align-items:center;justify-content:center;height:50px;border-radius:99px;font-weight:600;font-size:18px;top:10px}
+.pill.a{background:var(--coral);left:44px;width:230px}
+.pill.b{border:1.5px solid rgba(31,24,24,.4);left:294px;width:150px}
+
+/* phone: authored at 390, not shrunk from the desktop board */
+.mob .s{width:390px}
+.mob h1{font-size:45px}.mob h2{font-size:36px}.mob p{font-size:16px}.mob .m{font-size:14px}
+.mob #hero{height:752px;border-radius:18px 18px 0 0}
+.mob #hero .copy{left:24px;top:32px;width:342px;gap:12px}
+.mob #hero .who{font-size:16px}
+.mob #hero .copy p{width:342px}
+.mob #metacore{height:640px}
+.mob #metacore .copy{left:30px;top:196px;width:330px;gap:16px}
+.mob #metacore h2{font-size:41px}
+.mob #esh{height:520px}.mob #esh .copy{left:24px;top:32px;width:342px}
+.mob #rivals{height:510px}.mob #rivals .copy{left:24px;top:32px;width:342px}
+.mob #figbridge{height:520px}.mob #figbridge .copy{left:24px;top:32px;width:342px}
+.mob #cutoff{height:410px}.mob #cutoff .copy{left:24px;top:32px;width:342px}
+.mob #tools{height:340px}.mob #tools h2{left:24px;top:36px;width:350px;font-size:35px;line-height:1.3}
+.mob #clay{height:490px}.mob #clay h2{font-size:36px;letter-spacing:-.02em}
+.mob #clay .copy{left:24px;right:auto;width:342px;top:auto;bottom:30px;justify-content:flex-end}
+.mob #outro{height:560px}.mob #outro .copy{left:24px;bottom:18px;width:342px}
+.mob #outro h2{font-size:36px}
+.mob #links{height:84px;border-radius:0 0 18px 18px}
+.mob .pill{height:46px;font-size:16px;top:8px}
+.mob .pill.a{left:24px;width:98px}.mob .pill.b{left:138px;width:120px}
+
+.mob #cutoff .copy{gap:10px}
+.mob #metacore h2{font-size:41px}
+h1,h2{text-wrap:balance}
+.copy p{text-wrap:pretty}
+#tools h2{text-wrap:wrap}
+.mob #metacore h2{text-wrap:wrap}
